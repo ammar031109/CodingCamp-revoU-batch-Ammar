@@ -1,4 +1,3 @@
-// Welcome Name
 let userName = prompt("Enter your name:");
 
 if (userName !== null && userName !== "") {
@@ -6,7 +5,6 @@ if (userName !== null && userName !== "") {
         "Hi " + userName + ", Welcome To Website";
 }
 
-// Form Validation
 document.getElementById("messageForm").addEventListener("submit", function(e) {
     e.preventDefault();
 

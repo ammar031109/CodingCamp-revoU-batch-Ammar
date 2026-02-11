@@ -108,7 +108,7 @@ button {
     border-radius: 5px;
 }
 
-/* Responsive */
+
 @media screen and (max-width: 768px) {
     .hq-container {
         flex-direction: column;
