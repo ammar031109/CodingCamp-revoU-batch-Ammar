@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Company Profile</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>MyCompany</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#profile">Our Profile</a></li>
+            <li><a href="#contact">Message Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home -->
+    <section id="home" class="banner">
+        <h1 id="welcomeText">Hi, Welcome To Website</h1>
+        <p>This is our company profile website</p>
+    </section>
+
+    <!-- Headquarters -->
+    <section class="headquarter">
+        <h2>Our Headquarter</h2>
+        <div class="hq-container">
+            <div class="circle">Jakarta</div>
+            <div class="circle">Bandung</div>
+            <div class="circle">Surabaya</div>
+        </div>
+    </section>
+
+    <!-- Profile -->
+    <section id="profile" class="profile">
+        <h2>Our Profile</h2>
+        <div class="profile-content">
+            <h3>About The Company</h3>
+            <p>We are a technology company focused on innovation and digital solutions.</p>
+
+            <h3>Vision</h3>
+            <p>To become a leading digital company in Indonesia.</p>
+
+            <h3>Mission</h3>
+            <ul>
+                <li>Deliver high quality products</li>
+                <li>Provide excellent service</li>
+                <li>Support digital transformation</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Message Us -->
+    <section id="contact" class="contact">
+        <h2>Message Us</h2>
+        <div class="contact-container">
+
+            <form id="messageForm">
+                <label>Name</label>
+                <input type="text" id="name">
+
+                <label>Email</label>
+                <input type="email" id="email">
+
+                <label>Phone Number</label>
+                <input type="text" id="phone">
+
+                <label>Message</label>
+                <textarea id="message"></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+
+            <div class="result" id="resultBox">
+                <h3>Submitted Data:</h3>
+                <p id="resultText"></p>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
